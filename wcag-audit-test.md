@@ -44,10 +44,22 @@ Oplossing: de tekst donker de maken wat zorgt voor een beter contrast op een lic
 
 ### Links hebben geen herkenbare naam
 
-de link wordt niet goed voorgelezen 
+ er staat geen arial label in de links en a en wordt dan voorgelezen als en link met geen beschrijving voor mensen met een visuele beperking.
 
+<img width="670" height="533" alt="Schermopname (87)" src="https://github.com/user-attachments/assets/a0dae844-a667-40ca-8648-0cc4a75cf000" />
 
+Oplossing: om een arial label toe tevoegen aan de link met een beschrijving erin 
 
+### lijst ul bevat niet alleen li
+
+Dit betekent dat binnen een <ul> alleen <li>-elementen zijn toegestaan als directe kinderen. In mijn geval had ik een afbeelding <img> los <br>
+in de lijst geplaatst, zonder dat deze in een <li> stond. Hierdoor werd de lijststructuur ongeldig, en kunnen de schermlezers de inhoud <br>
+niet goed voorlezen.
+
+<img width="651" height="499" alt="Schermopname (88)" src="https://github.com/user-attachments/assets/63e9b9ea-1284-48be-8415-23e78780b3de" />
+
+oplossing: De oplossing is om de afbeelding binnen een <li>-element te plaatsen, zodat de structuur goed is en schermlezers <br>
+de lijst weer juist herkennen.
 
 
 
