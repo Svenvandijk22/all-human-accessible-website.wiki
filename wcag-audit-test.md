@@ -52,9 +52,9 @@ Oplossing: om een arial label toe tevoegen aan de link met een beschrijving erin
 
 ### lijst ul bevat niet alleen li
 
-Dit betekent dat binnen een ul alleen li elementen zijn toegestaan als directe kinderen. In mijn geval had ik een afbeelding img los <br>
-in de lijst geplaatst, zonder dat deze in een li stond. Hierdoor werd de lijststructuur ongeldig, en kunnen de schermlezers de inhoud <br>
-niet goed voorlezen.
+Dit betekent dat binnen een ul alleen li elementen zijn toegestaan als directe kinderen. In mijn geval had ik een  <br>
+afbeelding img los in de lijst geplaatst, zonder dat deze in een li stond. Hierdoor werd de lijststructuur ongeldig, <br>
+en kunnen de schermlezers de inhoud niet goed voorlezen.
 
 <img width="651" height="499" alt="Schermopname (88)" src="https://github.com/user-attachments/assets/63e9b9ea-1284-48be-8415-23e78780b3de" />
 
