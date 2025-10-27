@@ -7,4 +7,17 @@
 
 ### Afbeeldingselementen bevatten [alt]-kenmerken
 
-alle afbeeldingen bevatten in de html bevatten een altkenmerk
+Alle afbeeldingen bevatten in de html bevatten een altkenmerk
+
+
+### title website
+
+Document bevat een <title>-element<br>
+De titel geeft gebruikers van een schermlezer een overzicht van de pagina.
+
+### [aria-hidden="true"] is niet aanwezig in het document <body>
+
+informatie in de body wordt de aria hidden true niet weggelaten
+
+
+
