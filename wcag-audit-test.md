@@ -17,7 +17,7 @@ De titel geeft gebruikers van een schermlezer een overzicht van de pagina.
 
 ### [aria-hidden="true"] is niet aanwezig in het document <body>
 
-informatie in de body wordt de aria hidden true niet weggelaten
+informatie in de body (belangrijke content) wordt door aria hidden true niet weggelaten
 
 
 
