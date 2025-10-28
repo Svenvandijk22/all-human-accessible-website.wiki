@@ -62,4 +62,21 @@ oplossing: De oplossing is om de afbeelding binnen een li element te plaatsen, z
 de lijst weer juist herkennen.
 
 
+## handmatige test
 
+tijdens het tabben door slaat hij sommige stukken over zoals bij de locatie labels
+verder als je door mijn site heen tabt lukt het wel om alle konopen en links te bereiken op volgorde.
+
+
+<img width="1231" height="239" alt="Schermopname (89)" src="https://github.com/user-attachments/assets/988e626e-f4a0-4276-a766-22166fbf357a" />
+
+ik kan dit oplossen; tabindex wat er voor zorgt dat het focus baar is met tab en een ariel label met een dijdelijke uitleg wat voor label het is <br>
+wat er dan ook voor zorgt dat sschermlezers het goed voor kunnen lezen
+
+
+verder moet ik aan mijn artikel fotos alt toevoegen waarom ik dat nog niet had gedaan is omdat ik nog niet alle content in de site heb staan dus gebruik voorbeeld afbeeldingen
+
+
+
+<img width="1736" height="201" alt="Schermopname (90)" src="https://github.com/user-attachments/assets/ef5c8530-a478-44b3-9b36-44d448428c99" />`
+de voorbeeld fotos met nog geen alt
